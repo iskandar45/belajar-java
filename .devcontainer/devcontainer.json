@@ -1,0 +1,36 @@
+{
+    "name": "Java Development",
+
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "editor.fontSize": 16,
+                "editor.tabSize": 4,
+                "editor.formatOnSave": true,
+                "editor.minimap.enabled": false,
+                "editor.wordWrap": "on",
+                "editor.rulers": [100],
+                "files.autoSave": "afterDelay",
+                "terminal.integrated.defaultProfile.linux": "bash"
+            },
+
+            "extensions": [
+                "vscjava.vscode-java-pack",
+                "vscjava.vscode-maven",
+                "vscjava.vscode-gradle",
+                "eamodio.gitlens",
+                "usernamehw.errorlens",
+                "streetsidesoftware.code-spell-checker",
+                "PKief.material-icon-theme"
+            ]
+        }
+    },
+
+    "remoteUser": "vscode",
+
+    "postCreateCommand": "java -version && mvn -version && gradle -version"
+}
