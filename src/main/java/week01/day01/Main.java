@@ -26,11 +26,9 @@ public class Main {
     }
 
     public static void latihan2() {
-        System.out.println("============================");
         System.out.println("Nama      : Pak Nur Imam");
         System.out.println("Profesi   : Data Engineer");
         System.out.println("Target    : Java Developer");
-        System.out.println("============================");
     }
 
     public static void latihan3() {
